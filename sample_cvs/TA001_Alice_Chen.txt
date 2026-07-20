@@ -1,0 +1,41 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA001
+Name: Alice Chen
+Email: alice.chen@student.bupt.edu.cn
+Phone: +86 138-0000-0001
+
+[EDUCATION]
+Degree: B.Eng. Computer Science
+Institution: BUPT International School
+Expected Graduation: June 2026
+GPA: 3.8 / 4.0
+
+[SKILLS]
+Java;Python;C++;HTML;CSS;JavaScript;SQL;MySQL;Git;Maven;OOP;Data Structures;Algorithms
+
+[RELEVANT MODULES]
+EBU6304 Software Engineering | A
+EBU5476 Algorithms and Data Structures | A-
+EBU5432 Database Systems | A
+EBU6201 Object-Oriented Programming | A
+
+[TA EXPERIENCE]
+Lab Demonstrator (EBU6201 OOP), Sep 2025 - Jan 2026
+- Assisted 30+ students with Java exercises weekly
+- Held office hours twice a week
+
+[AVAILABILITY]
+Hours per week: 12
+
+[PREFERRED MODULES]
+Software Engineering
+OOP
+Algorithms
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

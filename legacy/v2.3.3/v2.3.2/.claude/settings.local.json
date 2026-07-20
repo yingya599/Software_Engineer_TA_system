@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls data:*)",
+      "Bash(ls src/main/resources)",
+      "Bash(mkdir -p data)",
+      "Bash(rm -f applications_1.csv jobs_1.csv mo_profiles_1.csv ta_profiles_1.csv applications.csv jobs.csv mo_profiles.csv ta_profiles.csv)",
+      "Bash(javac -version)"
+    ]
+  }
+}

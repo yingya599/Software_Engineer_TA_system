@@ -1,0 +1,36 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA008
+Name: Henry Sun
+Email: henry.sun@student.bupt.edu.cn
+Phone: +86 138-0000-0008
+
+[EDUCATION]
+Degree: B.Eng. Computer Science
+Institution: BUPT International School
+Expected Graduation: June 2027
+GPA: 2.9 / 4.0
+
+[SKILLS]
+Java;Python;HTML;CSS;Git;VS Code;Microsoft Office
+
+[RELEVANT MODULES]
+EBU4102 Programming Fundamentals | B
+EBU5432 Database Systems | B-
+
+[TA EXPERIENCE]
+None
+
+[AVAILABILITY]
+Hours per week: 6
+
+[PREFERRED MODULES]
+Programming Fundamentals
+Database Systems
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

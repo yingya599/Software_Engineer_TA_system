@@ -1,0 +1,12 @@
+J001,Software Engineering,Java;OOP;Testing,8,MO001,Open
+J002,Web Development,Servlet;HTML;Java,6,MO001,Open
+J003,Database Systems,SQL;Java,4,MO002,Open
+J004,Operating Systems,Python;OOP,5,MO002,Closed
+J005,Machine Learning,Python;Statistics;ML,10,MO003,Open
+J006,Computer Networks,C++;Networking,3,MO003,Closed
+J007,Advanced Java,Java;Concurrency;JVM,7,MO001,Open
+J008,Java Tutorials,Java;Teaching,2,MO002,Open
+JOB1779193061309,SE3510,java,8,MO001,Closed,2026-09-01
+JOB1779362000125,embedded system,STM32,6,MO001,Closed,
+JOB1779542637601,product development,product manager,6,MO002,Closed,2026-08-31
+JOB1779579246269,operating system,operating system,5,MO001,Open,2026-08-29

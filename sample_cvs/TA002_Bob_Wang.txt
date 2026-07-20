@@ -1,0 +1,38 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA002
+Name: Bob Wang
+Email: bob.wang@student.bupt.edu.cn
+Phone: +86 138-0000-0002
+
+[EDUCATION]
+Degree: B.Eng. Telecommunications Engineering
+Institution: BUPT International School
+Expected Graduation: June 2027
+GPA: 3.5 / 4.0
+
+[SKILLS]
+Python;MATLAB;C;TCP/IP;Socket Programming;Wireshark;Linux;Bash;Git;Signal Processing
+
+[RELEVANT MODULES]
+EBU5201 Computer Networks | A
+EBU5330 Operating Systems | B+
+EBU4102 Programming Fundamentals | A-
+EBU5476 Algorithms | B+
+
+[TA EXPERIENCE]
+None
+
+[AVAILABILITY]
+Hours per week: 10
+
+[PREFERRED MODULES]
+Computer Networks
+Operating Systems
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

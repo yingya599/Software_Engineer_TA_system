@@ -1,0 +1,47 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA009
+Name: Iris Wu
+Email: iris.wu@student.bupt.edu.cn
+Phone: +86 138-0000-0009
+
+[EDUCATION]
+Degree: B.Eng. Computer Science
+Institution: BUPT International School
+Expected Graduation: June 2026
+GPA: 4.0 / 4.0 (Perfect GPA, top of cohort 2023-2026)
+
+[SKILLS]
+Java;Python;C++;Haskell;Scala;LaTeX;Git;JUnit 5;Maven;Discrete Mathematics;Linear Algebra
+
+[RELEVANT MODULES]
+EBU6304 Software Engineering | A+
+EBU5476 Algorithms | A+
+EBU6201 Object-Oriented Programming | A+
+EBU6102 Artificial Intelligence | A+
+EBU5432 Database Systems | A+
+
+[TA EXPERIENCE]
+Head TA, EBU5476 Algorithms, Feb-May 2025
+- Coordinated a team of 3 TAs
+- Designed 4 weekly problem sets reviewed by the module lead
+- Delivered 8 tutorial sessions (avg. 25 students each)
+Head TA, EBU6304 Software Engineering, Sep-Dec 2025
+- Led sprint review sessions and agile demos
+- Wrote the official module revision guide (28 pages)
+
+[AVAILABILITY]
+Hours per week: 20
+
+[PREFERRED MODULES]
+Algorithms
+Software Engineering
+OOP
+Artificial Intelligence
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

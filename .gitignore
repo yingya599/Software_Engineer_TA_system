@@ -1,0 +1,19 @@
+target/
+bin/
+*.log
+.idea/
+*.class
+
+# Data files (allow seed CSVs under the canonical data/ package)
+*.csv
+!src/main/java/com/smartta/data/*.csv
+
+# LLM API key — never commit
+src/main/java/com/smartta/data/llm.properties
+
+# Uploaded CV files (user data)
+src/main/java/com/smartta/data/cv/
+
+# Maven files
+apache-maven-3.9.6/
+apache-maven-3.9.6-bin.zip

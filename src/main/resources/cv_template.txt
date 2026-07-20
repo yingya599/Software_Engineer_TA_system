@@ -1,0 +1,41 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+Instructions:
+  * Fill in each field after the colon (:).
+  * Do NOT rename or remove section headers [LIKE THIS].
+  * Required fields: Student ID, Name, Email, Hours per week.
+  * Skills must be semicolon-separated  (e.g.: Java;Python;SQL;OOP).
+  * For optional fields that do not apply, write "N/A" or leave blank.
+=======================================
+
+[PERSONAL INFO]
+Student ID: 
+Name: 
+Email: 
+Phone: 
+
+[EDUCATION]
+Degree: 
+Institution: 
+Expected Graduation: 
+GPA: 
+
+[SKILLS]
+(List skills separated by semicolons, e.g.: Java;Python;SQL;OOP)
+
+[RELEVANT MODULES]
+(One entry per line in the format:  Module Name | Grade)
+
+[TA EXPERIENCE]
+(Describe previous TA / demonstrator roles, or write: None)
+
+[AVAILABILITY]
+Hours per week: 
+
+[PREFERRED MODULES]
+(List modules you would like to TA, one per line)
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

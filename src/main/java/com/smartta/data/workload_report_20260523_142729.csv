@@ -1,0 +1,10 @@
+Student ID,Name,Assigned Hours,Threshold,Status
+TA001,Alice Zhang,8,15,OK
+TA002,Bob Liu,0,15,OK
+TA003,Carol Wang,7,15,OK
+TA004,David O'Brien,7,15,OK
+TA005,Eve Martinez,0,15,OK
+TA006,Frank Chen,21,15,OVERLOADED
+TA007,andy cai,0,15,OK
+TA008,andy cai,0,15,OK
+TA009,Andy Cai,0,15,OK

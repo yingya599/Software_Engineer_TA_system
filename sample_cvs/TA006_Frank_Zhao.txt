@@ -1,0 +1,41 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA006
+Name: Frank Zhao
+Email: frank.zhao@student.bupt.edu.cn
+Phone: +86 138-0000-0006
+
+[EDUCATION]
+Degree: B.Eng. Computer Science
+Institution: BUPT International School
+Expected Graduation: June 2026
+GPA: 3.6 / 4.0
+
+[SKILLS]
+Java;Kotlin;Swift;Android Development;iOS;Flutter;Spring Boot;REST API;Git;Firebase
+
+[RELEVANT MODULES]
+EBU6201 Object-Oriented Programming | A
+EBU6502 Web Technologies | A-
+EBU5432 Database Systems | B+
+EBU6304 Software Engineering | A-
+
+[TA EXPERIENCE]
+Workshop Facilitator, Mobile App Hackathon, Nov 2025
+- Mentored 5 teams through Android app development sprint
+- Assisted with debugging and UI/UX advice
+
+[AVAILABILITY]
+Hours per week: 12
+
+[PREFERRED MODULES]
+OOP
+Software Engineering
+Web Technologies
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

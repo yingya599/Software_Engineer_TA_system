@@ -1,0 +1,42 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA003
+Name: Carol Liu
+Email: carol.liu@student.bupt.edu.cn
+Phone: +86 138-0000-0003
+
+[EDUCATION]
+Degree: B.Eng. Computer Science
+Institution: BUPT International School
+Expected Graduation: June 2026
+GPA: 3.9 / 4.0 (Dean's List 2024, 2025)
+
+[SKILLS]
+Java;Python;Kotlin;SQL;React;Node.js;REST API;Docker;Git;CI/CD;Agile;UML;Design Patterns
+
+[RELEVANT MODULES]
+EBU6304 Software Engineering | A+
+EBU6201 Object-Oriented Programming | A+
+EBU5432 Database Systems | A
+EBU6502 Web Technologies | A
+
+[TA EXPERIENCE]
+Teaching Assistant, EBU6304 Software Engineering, Sep-Dec 2025
+- Marked coursework for 40 students
+- Delivered 2 guest revision sessions on UML modelling
+- Consistently rated 4.9/5 in student feedback
+
+[AVAILABILITY]
+Hours per week: 15
+
+[PREFERRED MODULES]
+Software Engineering
+Web Technologies
+OOP
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

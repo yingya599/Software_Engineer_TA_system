@@ -1,0 +1,41 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA004
+Name: David Zhang
+Email: david.zhang@student.bupt.edu.cn
+Phone: +86 138-0000-0004
+
+[EDUCATION]
+Degree: B.Eng. Artificial Intelligence
+Institution: BUPT International School
+Expected Graduation: June 2026
+GPA: 3.7 / 4.0
+
+[SKILLS]
+Python;R;Java;TensorFlow;PyTorch;scikit-learn;NumPy;Pandas;Jupyter;NLP;Computer Vision
+
+[RELEVANT MODULES]
+EBU6608 Machine Learning | A
+EBU6102 Artificial Intelligence | A-
+EBU5476 Algorithms | A
+EBU5432 Database Systems | B+
+
+[TA EXPERIENCE]
+Lab Helper, EBU6608 Machine Learning, Feb-May 2025
+- Supported students with Python environment setup and debugging
+- Reviewed lab notebooks and provided written feedback
+
+[AVAILABILITY]
+Hours per week: 8
+
+[PREFERRED MODULES]
+Machine Learning
+Artificial Intelligence
+Algorithms
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================

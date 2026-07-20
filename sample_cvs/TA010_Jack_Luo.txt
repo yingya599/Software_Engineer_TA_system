@@ -1,0 +1,41 @@
+=======================================
+  SMARTTA CURRICULUM VITAE TEMPLATE
+=======================================
+
+[PERSONAL INFO]
+Student ID: TA010
+Name: Jack Luo
+Email: jack.luo@student.bupt.edu.cn
+Phone: +86 138-0000-0010
+
+[EDUCATION]
+Degree: B.Eng. Computer Science
+Institution: BUPT International School
+Expected Graduation: June 2026
+GPA: 3.4 / 4.0
+
+[SKILLS]
+Java;Python;JavaScript;TypeScript;React;Vue.js;Node.js;Spring Boot;PostgreSQL;MongoDB;Docker;Git
+
+[RELEVANT MODULES]
+EBU6502 Web Technologies | A
+EBU6201 Object-Oriented Programming | A-
+EBU5432 Database Systems | A
+EBU6304 Software Engineering | B+
+
+[TA EXPERIENCE]
+Lab Demonstrator, EBU6502 Web Technologies, Sep-Dec 2025
+- Ran weekly lab sessions on HTML/CSS/JS (35 students)
+- Held extra Q&A sessions before assessments
+
+[AVAILABILITY]
+Hours per week: 10
+
+[PREFERRED MODULES]
+Web Technologies
+Database Systems
+OOP
+
+=======================================
+  END OF CV - SMARTTA RECRUITMENT SYSTEM
+=======================================
